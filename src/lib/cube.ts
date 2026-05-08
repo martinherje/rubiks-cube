@@ -101,10 +101,16 @@ export function applyMove(state: CubeState, move: Move): CubeState {
     // Compose rotations: world rotation applied first, then existing
     const cubeQ = new Quaternion(...c.quaternion);
     const newQ = rot.clone().multiply(cubeQ);
+    const quaternion: [number, number, number, number] = [
+      newQ.x,
+      newQ.y,
+      newQ.z,
+      newQ.w,
+    ];
     return {
       ...c,
       position: newPos,
-      quaternion: [newQ.x, newQ.y, newQ.z, newQ.w],
+      quaternion,
     };
   });
 
