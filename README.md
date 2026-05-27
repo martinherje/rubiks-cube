@@ -1,15 +1,15 @@
 # Rubik's Cube
 
-Interactive 3D Rubik's cube simulator. Scramble, twist, and solve in your browser.
+A vibe-coded interactive 3D Rubik's cube simulator.
 
 **[Live demo →](https://martinherje.github.io/rubiks-cube/)**
 
 ## Features
 
-- Faithful 3×3 cube rendered in 3D, with the standard Western colour scheme.
+- Faithful 3×3 cube rendered in 3D.
 - All 18 face turns (six faces × three modifiers: `R`, `R'`, `R²`).
 - Click-and-drag the canvas to orbit; pinch / scroll to zoom.
-- Keyboard shortcuts: `U D F B L R` for clockwise turns, hold `Shift` for prime, press `2` then a face for half-turns.
+- Keyboard shortcuts: `U D F B L R` for clockwise turns, hold `Shift` for prime.
 - **Scramble** — random sequence of 25 moves with no consecutive same-face turns.
 - **Solve** — currently plays back the inverse of the recorded scramble (works as long as no manual moves were made between scramble and solve). Real two-phase solver from any state is on the roadmap.
 - Live move history and scramble notation displayed in standard Singmaster notation.
